@@ -78,7 +78,16 @@ It works in **Arabic and English**, and you can try it with sample data without 
 | 📰 | **[Football Intelligence Agent](https://github.com/Amor296/football-news-agent)** | AI agent that writes factual football reports and emails them to subscribers, in Arabic and English |
 | ⚡ | **[Spark Churn Prediction](https://github.com/Amor296/Spark-Churn-Prediction)** | End-to-end big data pipeline in PySpark on 500,000 records, weighted logistic regression |
 
-## 🐍 Activity
+## 📊 GitHub Activity & Statistics
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Amor296&theme=github-dark-blue&background=0B1220&ring=2FBF71&fire=2FBF71&currStreakLabel=2FBF71&border=30363D&hide_border=false" alt="Contribution streak">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Amor296/Amor296/output/stats.svg" alt="GitHub stats" height="200">
+  <img src="https://raw.githubusercontent.com/Amor296/Amor296/output/activity.svg" alt="Contribution activity, last 30 days" height="200">
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amor296/Amor296/output/snake-dark.svg">
