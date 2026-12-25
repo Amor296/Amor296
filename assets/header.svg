@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#0e1d2b"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0.85" cy="0.3" r="0.6"><stop offset="0" stop-color="#2fbf71" stop-opacity=".25"/><stop offset="1" stop-color="#2fbf71" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="0.1" cy="1" r="0.6"><stop offset="0" stop-color="#3b82f6" stop-opacity=".18"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#2fbf71"/></linearGradient>
+    <style>
+      .t{font-family:Inter,'Segoe UI',Arial,sans-serif}
+      .draw{stroke-dasharray:900;stroke-dashoffset:900;animation:d 3s ease-out forwards}
+      @keyframes d{to{stroke-dashoffset:0}}
+      .pop{opacity:0;animation:o .5s ease-out forwards}
+      @keyframes o{to{opacity:1}}
+      .pass{stroke-dasharray:5 7;animation:r 1.8s linear infinite}
+      @keyframes r{to{stroke-dashoffset:-24}}
+    </style>
+  </defs>
+  <rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#g1)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#g2)"/>
+
+  <!-- grid -->
+  <g stroke="#ffffff" stroke-opacity=".04">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200"/>
+    <path d="M100 0V340M200 0V340M300 0V340M400 0V340M500 0V340M600 0V340M700 0V340M800 0V340M900 0V340M1000 0V340M1100 0V340"/>
+  </g>
+
+  <!-- data line (xG-style) -->
+  <g transform="translate(700,60)">
+    <path d="M0 200 L60 185 L120 190 L180 150 L240 160 L300 110 L360 120 L420 60" fill="none" stroke="url(#line)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="draw"/>
+    <g fill="#0b1220" stroke="#2fbf71" stroke-width="2.5">
+      <circle cx="180" cy="150" r="6" class="pop" style="animation-delay:1.2s"/>
+      <circle cx="300" cy="110" r="6" class="pop" style="animation-delay:1.9s"/>
+      <circle cx="420" cy="60" r="7" class="pop" style="animation-delay:2.7s"/>
+    </g>
+    <!-- passing network -->
+    <g transform="translate(40,10)">
+      <path d="M0 40 L70 10 L140 45 M70 10 L90 85 M0 40 L90 85" fill="none" stroke="#f0b43c" stroke-width="1.8" stroke-opacity=".8" class="pass"/>
+      <g fill="#e8edf2"><circle cx="0" cy="40" r="5"/><circle cx="70" cy="10" r="5"/><circle cx="140" cy="45" r="5"/><circle cx="90" cy="85" r="5"/></g>
+    </g>
+    <text x="330" y="235" class="t" font-size="13" fill="#5b6b7b">xG · passing networks · models</text>
+  </g>
+
+  <text x="70" y="92" class="t" font-size="16" font-weight="700" letter-spacing="3" fill="#2fbf71">HI, I'M</text>
+  <text x="70" y="160" class="t" font-size="62" font-weight="800" fill="#e8edf2">Amr Alaa</text>
+  <text x="70" y="208" class="t" font-size="24" font-weight="600" fill="#9fb3c8">Football Data Analyst · Data Scientist</text>
+  <text x="70" y="244" class="t" font-size="24" font-weight="600" fill="#9fb3c8">AI &amp; Full-Stack Builder</text>
+  <rect x="70" y="272" width="120" height="4" rx="2" fill="url(#line)"/>
+</svg>

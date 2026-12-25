@@ -1,0 +1,86 @@
+<div align="center">
+
+<img src="assets/header.svg" width="100%" alt="Amr Alaa · Football Data Analyst · Data Scientist · AI & Full-Stack Builder">
+
+<a href="https://github.com/Amor296"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=2FBF71&center=true&vCenter=true&width=720&lines=Turning+match+data+into+football+decisions;Machine+learning+%C2%B7+Big+data+%C2%B7+AI+agents;From+notebook+to+live+product" alt="Typing intro"></a>
+
+</div>
+
+## 👋 About me
+
+I work where **football, data and software** meet. I take raw event data, find the story in it, and turn it into
+something a coach, a scout or a business can act on: a tactical report, a model, or a full web product.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### ⚽ Football analytics
+Tactical deep dives with **StatsBomb** event data: pass maps, heatmaps, shot maps, **xG** flow, player comparisons
+and scouting dashboards.
+
+</td>
+<td width="33%" valign="top">
+
+### 📊 Data science & ML
+Cleaning, analysis and models at scale: **PySpark** on 500k+ records, churn prediction, customer and sales analytics.
+
+</td>
+<td width="33%" valign="top">
+
+### 🤖 AI & products
+**LLM agents**, semantic search and full-stack web apps, from the first notebook to a live, tested product in
+**Arabic and English**.
+
+</td>
+</tr>
+</table>
+
+## 🛠 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,react,ts,postgres,sqlite,docker,githubactions,git,linux&perline=12" alt="Tech stack">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
+  <img src="https://img.shields.io/badge/StatsBomb-000000?style=flat-square&logo=databricks&logoColor=white">
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white">
+  <img src="https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white">
+</p>
+
+## 🚀 Selected work
+
+| | Project | What it shows |
+|:---:|---|---|
+| 🏆 | **[Euro 2024 Final: Tactical Analysis](https://github.com/Amor296/Euro2024-Tactical-Analysis)** | Interactive dashboard on StatsBomb data: pass maps, heatmaps, carries, Yamal vs Saka head to head |
+| 🌍 | **[World Cup Final 2022](https://github.com/Amor296/World-Cup-Final-2022-Analysis)** | Argentina vs France: shot maps, goalkeeper performance and xG momentum |
+| 🦊 | **[Leicester 2016: Championship DNA](https://github.com/Amor296/Leicester-vs-Bournemouth-Tactical-Analysis-2016)** | Kanté's defensive work and Mahrez's creativity in numbers |
+| 🔎 | **[NextGen Scout: Big 5](https://github.com/Amor296/NextGen-Scout-Big5)** | Scouting dashboard for Europe's top 5 leagues: xG, market value projection, player comparison |
+| 📰 | **[Football Intelligence Agent](https://github.com/Amor296/football-news-agent)** | AI agent that writes factual football reports and emails them to subscribers, in Arabic and English |
+| ⚡ | **[Spark Churn Prediction](https://github.com/Amor296/Spark-Churn-Prediction)** | End-to-end big data pipeline in PySpark on 500,000 records, weighted logistic regression |
+| 🛒 | **[E-commerce Data Analysis](https://github.com/Amor296/E-commerce_Data_Analysis)** | Which products drive profit, which customers stay loyal, how seasons move revenue |
+| ⚛️ | **[Grover's Algorithm: Quantum Cryptanalysis](https://github.com/Amor296/AND-Grover-Quantum-Cryptanalysis)** | Grover's search for a 4-bit key with Qiskit, run on IBM Quantum hardware |
+
+## 🐍 Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amor296/Amor296/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Amor296/Amor296/output/snake-light.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Amor296/Amor296/output/snake-dark.svg" width="100%">
+</picture>
+
+<div align="center">
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=Amor296&color=2fbf71&style=flat-square&label=Profile+views" alt="Profile views">
+
+<sub>Football · Data · AI — always building something.</sub>
+
+</div>
