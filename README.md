@@ -37,6 +37,15 @@ Cleaning, analysis and models at scale: **PySpark** on 500k+ records, churn pred
 </tr>
 </table>
 
+## ⚽ Building: [Midan](https://midan.prod.page/en)
+
+<a href="https://midan.prod.page/en"><img src="assets/midan.png" width="100%" alt="Midan: scouting, match analysis and player development"></a>
+
+**Midan** is a football platform I built for coaches, players, agents and academies: scouting from real match data, a tactics board, player assessments and AI-built training sessions.
+It works in **Arabic and English**, and you can try it with sample data without signing up.
+
+<p align="center"><a href="https://midan.prod.page/en"><img src="https://img.shields.io/badge/Open_Midan-midan.prod.page-2fbf71?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Midan"></a></p>
+
 ## 🛠 Tech stack
 
 <p align="center">
