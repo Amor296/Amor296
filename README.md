@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" width="100%" alt="Amr Alaa · Football Data Analyst · Data Scientist · Learning Quantum Computing">
 
-<a href="https://github.com/Amor296"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=2FBF71&center=true&vCenter=true&width=720&lines=Turning+match+data+into+football+decisions;Machine+learning+%C2%B7+Big+data+%C2%B7+AI+agents;Now+learning%3A+Quantum+Computing+%E2%9A%9B%EF%B8%8F" alt="Typing intro"></a>
+<a href="https://github.com/Amor296"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=2FBF71&center=true&vCenter=true&width=720&lines=Turning+match+data+into+football+decisions;Machine+learning+%C2%B7+Big+data+%C2%B7+AI+agents;Now+learning%3A+Quantum+Computing" alt="Typing intro"></a>
 
 </div>
 
@@ -11,7 +11,7 @@
 I work where **football, data and software** meet. I take raw event data, find the story in it, and turn it into
 something a coach, a scout or a business can act on: a tactical report, a model, or an AI tool.
 
-⚛️ **Currently learning quantum computing**: quantum algorithms with **Qiskit**, running my first experiments on real IBM Quantum hardware.
+**Currently learning quantum computing**: quantum algorithms with **Qiskit**, running my first experiments on real IBM Quantum hardware.
 
 <table>
 <tr>

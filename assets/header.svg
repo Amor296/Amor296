@@ -1,50 +1,166 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#0e1d2b"/>
+      <stop offset="0" stop-color="#070b14"/><stop offset=".55" stop-color="#0a1424"/><stop offset="1" stop-color="#071a14"/>
     </linearGradient>
-    <radialGradient id="g1" cx="0.85" cy="0.3" r="0.6"><stop offset="0" stop-color="#2fbf71" stop-opacity=".25"/><stop offset="1" stop-color="#2fbf71" stop-opacity="0"/></radialGradient>
-    <radialGradient id="g2" cx="0.1" cy="1" r="0.6"><stop offset="0" stop-color="#3b82f6" stop-opacity=".18"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
-    <linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#2fbf71"/></linearGradient>
+    <radialGradient id="blobG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2fbf71" stop-opacity=".45"/><stop offset="1" stop-color="#2fbf71" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blobB" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3b82f6" stop-opacity=".35"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blobP" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".35"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#7ee2a8"/><stop offset=".55" stop-color="#93c5fd"/><stop offset="1" stop-color="#ffffff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset=".5" stop-color="#2fbf71"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <linearGradient id="pitch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f2a1e"/><stop offset="1" stop-color="#0b1f17"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="30"/></filter>
+    <clipPath id="card"><rect width="1200" height="360" rx="22"/></clipPath>
     <style>
       .t{font-family:Inter,'Segoe UI',Arial,sans-serif}
-      .draw{stroke-dasharray:900;stroke-dashoffset:900;animation:d 3s ease-out forwards}
-      @keyframes d{to{stroke-dashoffset:0}}
-      .pop{opacity:0;animation:o .5s ease-out forwards}
-      @keyframes o{to{opacity:1}}
-      .pass{stroke-dasharray:5 7;animation:r 1.8s linear infinite}
-      @keyframes r{to{stroke-dashoffset:-24}}
+      .flow{stroke-dasharray:6 8;animation:flow 1.6s linear infinite}
+      @keyframes flow{to{stroke-dashoffset:-28}}
+      .pulse{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      @keyframes pulse{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.9);opacity:0}}
+      .rise{transform-box:fill-box;transform-origin:bottom;animation:rise 3.2s ease-in-out infinite}
+      @keyframes rise{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+      .spin{transform-box:view-box;animation:spin 9s linear infinite}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      .float{animation:float 5s ease-in-out infinite}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+      .fade{opacity:0;animation:fade .9s ease-out forwards}
+      @keyframes fade{to{opacity:1}}
+      .bar{transform-box:fill-box;transform-origin:left;animation:grow 1.4s .6s cubic-bezier(.2,.8,.2,1) both}
+      @keyframes grow{from{transform:scaleX(0)}}
+      .twinkle{animation:tw 3s ease-in-out infinite}
+      @keyframes tw{0%,100%{opacity:.15}50%{opacity:.8}}
     </style>
   </defs>
-  <rect width="1200" height="340" rx="20" fill="url(#bg)"/>
-  <rect width="1200" height="340" rx="20" fill="url(#g1)"/>
-  <rect width="1200" height="340" rx="20" fill="url(#g2)"/>
 
-  <!-- grid -->
-  <g stroke="#ffffff" stroke-opacity=".04">
-    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200"/>
-    <path d="M100 0V340M200 0V340M300 0V340M400 0V340M500 0V340M600 0V340M700 0V340M800 0V340M900 0V340M1000 0V340M1100 0V340"/>
-  </g>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <!-- moving light blobs -->
+    <circle r="220" fill="url(#blobG)" filter="url(#soft)"><animateMotion dur="18s" repeatCount="indefinite" path="M930 90 C1050 200 850 300 760 200 S860 20 930 90Z"/></circle>
+    <circle r="200" fill="url(#blobB)" filter="url(#soft)"><animateMotion dur="22s" repeatCount="indefinite" path="M120 330 C300 250 420 360 260 380 S40 380 120 330Z"/></circle>
+    <circle r="160" fill="url(#blobP)" filter="url(#soft)"><animateMotion dur="20s" repeatCount="indefinite" path="M560 40 C700 0 680 140 580 120 S470 70 560 40Z"/></circle>
 
-  <!-- data line (xG-style) -->
-  <g transform="translate(700,60)">
-    <path d="M0 200 L60 185 L120 190 L180 150 L240 160 L300 110 L360 120 L420 60" fill="none" stroke="url(#line)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="draw"/>
-    <g fill="#0b1220" stroke="#2fbf71" stroke-width="2.5">
-      <circle cx="180" cy="150" r="6" class="pop" style="animation-delay:1.2s"/>
-      <circle cx="300" cy="110" r="6" class="pop" style="animation-delay:1.9s"/>
-      <circle cx="420" cy="60" r="7" class="pop" style="animation-delay:2.7s"/>
+    <!-- dot grid -->
+    <g fill="#ffffff" opacity=".07">
+      <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2"/></pattern>
+      <rect width="1200" height="360" fill="url(#dots)"/>
     </g>
-    <!-- passing network -->
-    <g transform="translate(40,10)">
-      <path d="M0 40 L70 10 L140 45 M70 10 L90 85 M0 40 L90 85" fill="none" stroke="#f0b43c" stroke-width="1.8" stroke-opacity=".8" class="pass"/>
-      <g fill="#e8edf2"><circle cx="0" cy="40" r="5"/><circle cx="70" cy="10" r="5"/><circle cx="140" cy="45" r="5"/><circle cx="90" cy="85" r="5"/></g>
+    <!-- stars -->
+    <g fill="#cfe9ff">
+      <circle cx="610" cy="40" r="1.6" class="twinkle"/><circle cx="690" cy="320" r="1.4" class="twinkle" style="animation-delay:.8s"/>
+      <circle cx="560" cy="250" r="1.2" class="twinkle" style="animation-delay:1.6s"/><circle cx="1160" cy="40" r="1.5" class="twinkle" style="animation-delay:2.2s"/>
+      <circle cx="40" cy="40" r="1.3" class="twinkle" style="animation-delay:1.1s"/><circle cx="480" cy="330" r="1.4" class="twinkle" style="animation-delay:.4s"/>
     </g>
-    <text x="330" y="235" class="t" font-size="13" fill="#5b6b7b">xG · passing networks · models</text>
-  </g>
 
-  <text x="70" y="92" class="t" font-size="16" font-weight="700" letter-spacing="3" fill="#2fbf71">HI, I'M</text>
-  <text x="70" y="160" class="t" font-size="62" font-weight="800" fill="#e8edf2">Amr Alaa</text>
-  <text x="70" y="208" class="t" font-size="24" font-weight="600" fill="#9fb3c8">Football Data Analyst · Data Scientist</text>
-  <text x="70" y="244" class="t" font-size="24" font-weight="600" fill="#9fb3c8">Now learning: Quantum Computing ⚛️</text>
-  <rect x="70" y="272" width="120" height="4" rx="2" fill="url(#line)"/>
+    <!-- ===== Tactical pitch with live passing network ===== -->
+    <g transform="translate(690,48)">
+      <rect x="0" y="0" width="440" height="264" rx="14" fill="url(#pitch)" stroke="#2fbf71" stroke-opacity=".35"/>
+      <g fill="none" stroke="#7ee2a8" stroke-opacity=".22" stroke-width="1.6">
+        <rect x="14" y="14" width="412" height="236" rx="4"/>
+        <line x1="220" y1="14" x2="220" y2="250"/>
+        <circle cx="220" cy="132" r="38"/>
+        <rect x="14" y="72" width="58" height="120"/><rect x="368" y="72" width="58" height="120"/>
+        <rect x="14" y="104" width="22" height="56"/><rect x="404" y="104" width="22" height="56"/>
+      </g>
+      <!-- heat zone -->
+      <ellipse cx="300" cy="96" rx="70" ry="44" fill="#2fbf71" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></ellipse>
+
+      <!-- passing lanes -->
+      <g fill="none" stroke-linecap="round">
+        <g stroke="#7ee2a8" stroke-opacity=".28" stroke-width="5">
+          <path d="M60 132 L140 70 L230 90 L300 96 L370 132"/>
+          <path d="M60 132 L140 200 L230 170 L300 96"/>
+          <path d="M140 70 L140 200 M230 90 L230 170 M230 170 L330 200 L370 132"/>
+        </g>
+        <g stroke="#f0b43c" stroke-width="2" filter="url(#glow)" class="flow">
+          <path d="M60 132 L140 70 L230 90 L300 96 L370 132"/>
+          <path d="M60 132 L140 200 L230 170 L300 96" style="animation-delay:-.6s"/>
+          <path d="M230 170 L330 200 L370 132" style="animation-delay:-1.1s"/>
+        </g>
+      </g>
+
+      <!-- players -->
+      <g>
+        <g fill="#2fbf71" class="pulse"><circle cx="300" cy="96" r="11"/></g>
+        <g fill="#3b82f6" class="pulse" style="animation-delay:.8s"><circle cx="140" cy="70" r="9"/></g>
+        <g fill="#3b82f6" class="pulse" style="animation-delay:1.6s"><circle cx="230" cy="170" r="9"/></g>
+        <g stroke="#0b1220" stroke-width="2.5" filter="url(#glow)">
+          <circle cx="60" cy="132" r="9" fill="#e8edf2"/>
+          <circle cx="140" cy="70" r="9" fill="#93c5fd"/><circle cx="140" cy="200" r="9" fill="#93c5fd"/>
+          <circle cx="230" cy="90" r="9" fill="#e8edf2"/><circle cx="230" cy="170" r="9" fill="#93c5fd"/>
+          <circle cx="300" cy="96" r="11" fill="#2fbf71"/>
+          <circle cx="330" cy="200" r="9" fill="#e8edf2"/><circle cx="370" cy="132" r="9" fill="#e8edf2"/>
+        </g>
+        <!-- opponents -->
+        <g fill="#e0574a" opacity=".85" stroke="#0b1220" stroke-width="2">
+          <circle cx="265" cy="125" r="7"/><circle cx="330" cy="150" r="7"/><circle cx="345" cy="80" r="7"/><circle cx="395" cy="185" r="7"/><circle cx="405" cy="132" r="7"/>
+        </g>
+      </g>
+
+      <!-- the ball runs the move -->
+      <circle r="5" fill="#ffffff" filter="url(#glow)">
+        <animateMotion dur="5s" repeatCount="indefinite" path="M60 132 L140 200 L230 170 L300 96 L370 132 L60 132" keyPoints="0;0.17;0.34;0.53;0.7;1" keyTimes="0;0.18;0.36;0.56;0.78;1" calcMode="linear"/>
+      </circle>
+
+      <!-- shot to goal with xG -->
+      <path d="M370 132 Q400 120 426 132" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="3 5" opacity=".7" class="flow"/>
+    </g>
+
+    <!-- floating stat cards -->
+    <g class="float">
+      <g transform="translate(1012,20)">
+        <rect width="150" height="58" rx="12" fill="#0b1220" fill-opacity=".85" stroke="#2fbf71" stroke-opacity=".6"/>
+        <text x="14" y="23" class="t" font-size="11" letter-spacing="1.5" fill="#7ee2a8">xG · LAST 5</text>
+        <g transform="translate(14,32)" fill="url(#accent)">
+          <rect x="0" y="0" width="10" height="18" rx="3" class="rise"/>
+          <rect x="14" y="0" width="10" height="18" rx="3" class="rise" style="animation-delay:.3s"/>
+          <rect x="28" y="0" width="10" height="18" rx="3" class="rise" style="animation-delay:.6s"/>
+          <rect x="42" y="0" width="10" height="18" rx="3" class="rise" style="animation-delay:.9s"/>
+          <rect x="56" y="0" width="10" height="18" rx="3" class="rise" style="animation-delay:1.2s"/>
+        </g>
+        <text x="136" y="47" text-anchor="end" class="t" font-size="16" font-weight="800" fill="#e8edf2">2.31</text>
+      </g>
+    </g>
+    <g class="float" style="animation-delay:-2.5s">
+      <g transform="translate(640,250)">
+        <rect width="176" height="58" rx="12" fill="#0b1220" fill-opacity=".85" stroke="#8b5cf6" stroke-opacity=".7"/>
+        <!-- mini atom -->
+        <g transform="translate(30,29)" fill="none" stroke="#a78bfa" stroke-width="1.6">
+          <g class="spin" style="transform-origin:0 0"><ellipse rx="17" ry="6.5"/></g>
+          <g class="spin" style="transform-origin:0 0;animation-duration:7s;animation-direction:reverse"><ellipse rx="17" ry="6.5" transform="rotate(60)"/></g>
+          <g class="spin" style="transform-origin:0 0;animation-duration:11s"><ellipse rx="17" ry="6.5" transform="rotate(-60)"/></g>
+          <circle r="3.2" fill="#c4b5fd" stroke="none" filter="url(#glow)"/>
+        </g>
+        <text x="58" y="25" class="t" font-size="11" letter-spacing="1.5" fill="#c4b5fd">QUBITS</text>
+        <text x="58" y="44" class="t" font-size="14" font-weight="700" fill="#e8edf2">|ψ⟩ = α|0⟩ + β|1⟩</text>
+      </g>
+    </g>
+
+    <!-- ===== Left side: name ===== -->
+    <g>
+      <rect x="70" y="70" width="104" height="26" rx="13" fill="#2fbf71" fill-opacity=".14" stroke="#2fbf71" stroke-opacity=".5"/>
+      <circle cx="86" cy="83" r="4" fill="#2fbf71"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+      <text x="98" y="88" class="t" font-size="13" font-weight="700" letter-spacing="2" fill="#7ee2a8">HI, I'M</text>
+    </g>
+    <text x="66" y="168" class="t" font-size="72" font-weight="900" letter-spacing="-1.5" fill="url(#name)" style="animation-delay:.2s">Amr Alaa</text>
+    <rect x="70" y="190" width="200" height="4" rx="2" fill="url(#accent)" class="bar"/>
+    <g>
+      <text x="70" y="232" class="t" font-size="24" font-weight="600" fill="#cbd5e1">Football Data Analyst <tspan fill="#2fbf71">·</tspan> Data Scientist</text>
+      <text x="70" y="266" class="t" font-size="20" font-weight="500" fill="#a78bfa">Now learning Quantum Computing</text>
+    </g>
+    <g class="t" font-size="13" font-weight="600">
+      <rect x="70" y="290" width="92" height="28" rx="14" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".14"/>
+      <text x="116" y="309" text-anchor="middle" fill="#cbd5e1">⚽ Football</text>
+      <rect x="170" y="290" width="76" height="28" rx="14" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".14"/>
+      <text x="208" y="309" text-anchor="middle" fill="#cbd5e1">📊 Data</text>
+      <rect x="254" y="290" width="62" height="28" rx="14" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".14"/>
+      <text x="285" y="309" text-anchor="middle" fill="#cbd5e1">🤖 AI</text>
+      <rect x="324" y="290" width="96" height="28" rx="14" fill="#8b5cf6" fill-opacity=".14" stroke="#8b5cf6" stroke-opacity=".5"/>
+      <text x="372" y="309" text-anchor="middle" fill="#c4b5fd">Quantum</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="359" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
 </svg>
