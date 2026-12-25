@@ -167,5 +167,4 @@ if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "stats.svg").write_text(stats_card(u), encoding="utf-8")
     (OUT / "activity.svg").write_text(activity_card(u), encoding="utf-8")
-    (OUT / "langs.svg").write_text(langs_card(languages(u)), encoding="utf-8")
-    print("wrote stats, activity and languages cards", "(private repos included)" if STATS_TOKEN else "(public repos)")
+    print("wrote stats and activity cards")

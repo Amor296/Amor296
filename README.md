@@ -89,10 +89,6 @@ It works in **Arabic and English**, and you can try it with sample data without 
   <img src="https://raw.githubusercontent.com/Amor296/Amor296/output/activity.svg" alt="Contribution activity, last 30 days" height="200">
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Amor296/Amor296/output/langs.svg" alt="Top languages" height="182">
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amor296/Amor296/output/snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Amor296/Amor296/output/snake-light.svg">
