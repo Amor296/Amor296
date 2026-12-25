@@ -1,15 +1,17 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Amr Alaa · Football Data Analyst · Data Scientist · AI & Full-Stack Builder">
+<img src="assets/header.svg" width="100%" alt="Amr Alaa · Football Data Analyst · Data Scientist · Learning Quantum Computing">
 
-<a href="https://github.com/Amor296"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=2FBF71&center=true&vCenter=true&width=720&lines=Turning+match+data+into+football+decisions;Machine+learning+%C2%B7+Big+data+%C2%B7+AI+agents;From+notebook+to+live+product" alt="Typing intro"></a>
+<a href="https://github.com/Amor296"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=2FBF71&center=true&vCenter=true&width=720&lines=Turning+match+data+into+football+decisions;Machine+learning+%C2%B7+Big+data+%C2%B7+AI+agents;Now+learning%3A+Quantum+Computing+%E2%9A%9B%EF%B8%8F" alt="Typing intro"></a>
 
 </div>
 
 ## 👋 About me
 
 I work where **football, data and software** meet. I take raw event data, find the story in it, and turn it into
-something a coach, a scout or a business can act on: a tactical report, a model, or a full web product.
+something a coach, a scout or a business can act on: a tactical report, a model, or an AI tool.
+
+⚛️ **Currently learning quantum computing**: quantum algorithms with **Qiskit**, running my first experiments on real IBM Quantum hardware.
 
 <table>
 <tr>
@@ -29,8 +31,7 @@ Cleaning, analysis and models at scale: **PySpark** on 500k+ records, churn pred
 <td width="33%" valign="top">
 
 ### 🤖 AI & products
-**LLM agents**, semantic search and full-stack web apps, from the first notebook to a live, tested product in
-**Arabic and English**.
+**LLM agents**, semantic search and AI tools that work in **Arabic and English**.
 
 </td>
 </tr>
@@ -58,6 +59,7 @@ Cleaning, analysis and models at scale: **PySpark** on 500k+ records, churn pred
 
 | | Project | What it shows |
 |:---:|---|---|
+| ⚛️ | **[Grover's Algorithm: Quantum Cryptanalysis](https://github.com/Amor296/AND-Grover-Quantum-Cryptanalysis)** | Grover's search for a 4-bit key with Qiskit, run on IBM Quantum hardware |
 | 🏆 | **[Euro 2024 Final: Tactical Analysis](https://github.com/Amor296/Euro2024-Tactical-Analysis)** | Interactive dashboard on StatsBomb data: pass maps, heatmaps, carries, Yamal vs Saka head to head |
 | 🌍 | **[World Cup Final 2022](https://github.com/Amor296/World-Cup-Final-2022-Analysis)** | Argentina vs France: shot maps, goalkeeper performance and xG momentum |
 | 🦊 | **[Leicester 2016: Championship DNA](https://github.com/Amor296/Leicester-vs-Bournemouth-Tactical-Analysis-2016)** | Kanté's defensive work and Mahrez's creativity in numbers |
@@ -65,7 +67,6 @@ Cleaning, analysis and models at scale: **PySpark** on 500k+ records, churn pred
 | 📰 | **[Football Intelligence Agent](https://github.com/Amor296/football-news-agent)** | AI agent that writes factual football reports and emails them to subscribers, in Arabic and English |
 | ⚡ | **[Spark Churn Prediction](https://github.com/Amor296/Spark-Churn-Prediction)** | End-to-end big data pipeline in PySpark on 500,000 records, weighted logistic regression |
 | 🛒 | **[E-commerce Data Analysis](https://github.com/Amor296/E-commerce_Data_Analysis)** | Which products drive profit, which customers stay loyal, how seasons move revenue |
-| ⚛️ | **[Grover's Algorithm: Quantum Cryptanalysis](https://github.com/Amor296/AND-Grover-Quantum-Cryptanalysis)** | Grover's search for a 4-bit key with Qiskit, run on IBM Quantum hardware |
 
 ## 🐍 Activity
 

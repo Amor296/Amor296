@@ -45,6 +45,6 @@
   <text x="70" y="92" class="t" font-size="16" font-weight="700" letter-spacing="3" fill="#2fbf71">HI, I'M</text>
   <text x="70" y="160" class="t" font-size="62" font-weight="800" fill="#e8edf2">Amr Alaa</text>
   <text x="70" y="208" class="t" font-size="24" font-weight="600" fill="#9fb3c8">Football Data Analyst · Data Scientist</text>
-  <text x="70" y="244" class="t" font-size="24" font-weight="600" fill="#9fb3c8">AI &amp; Full-Stack Builder</text>
+  <text x="70" y="244" class="t" font-size="24" font-weight="600" fill="#9fb3c8">Now learning: Quantum Computing ⚛️</text>
   <rect x="70" y="272" width="120" height="4" rx="2" fill="url(#line)"/>
 </svg>
