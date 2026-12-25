@@ -75,7 +75,6 @@ It works in **Arabic and English**, and you can try it with sample data without 
 | 🔎 | **[NextGen Scout: Big 5](https://github.com/Amor296/NextGen-Scout-Big5)** | Scouting dashboard for Europe's top 5 leagues: xG, market value projection, player comparison |
 | 📰 | **[Football Intelligence Agent](https://github.com/Amor296/football-news-agent)** | AI agent that writes factual football reports and emails them to subscribers, in Arabic and English |
 | ⚡ | **[Spark Churn Prediction](https://github.com/Amor296/Spark-Churn-Prediction)** | End-to-end big data pipeline in PySpark on 500,000 records, weighted logistic regression |
-| 🛒 | **[E-commerce Data Analysis](https://github.com/Amor296/E-commerce_Data_Analysis)** | Which products drive profit, which customers stay loyal, how seasons move revenue |
 
 ## 🐍 Activity
 
