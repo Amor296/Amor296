@@ -13,6 +13,8 @@ something a coach, a scout or a business can act on: a tactical report, a model,
 
 **Currently learning quantum computing**: quantum algorithms with **Qiskit**, running my first experiments on real IBM Quantum hardware.
 
+🧪 **Learning in public:** every new thing I learn becomes a small experiment in **[Learning Lab](https://github.com/Amor296/learning-lab)**, with a news digest every week.
+
 <table>
 <tr>
 <td width="33%" valign="top">
