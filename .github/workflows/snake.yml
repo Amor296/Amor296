@@ -28,6 +28,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}   # optional: read-only token so private repos count in the languages card
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

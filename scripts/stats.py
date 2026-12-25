@@ -1,4 +1,8 @@
-"""Draw the profile's stats and contribution-activity cards as SVG, from the GitHub API.
+"""Draw the profile's stats, contribution-activity and top-languages cards as SVG.
+
+Languages: counted by size, without Jupyter notebooks (their saved outputs would
+swamp the real code). With a STATS_TOKEN secret that can read private repos, the
+private ones (Midan) are counted too; only language totals are shown, never names.
 
 Run by .github/workflows/snake.yml every day with the workflow's own token; the
 cards are published to the `output` branch next to the snake, so they never depend
@@ -13,6 +17,9 @@ from html import escape
 
 USER = os.environ.get("GITHUB_USER", "Amor296")
 TOKEN = os.environ["GITHUB_TOKEN"]
+STATS_TOKEN = os.environ.get("STATS_TOKEN") or ""
+SKIP_LANGS = {"Jupyter Notebook"}
+SKIP_REPOS = {"Midan_AI", "desktop-tutorial"}   # an old copy of Midan, and GitHub's tutorial
 OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "dist")
 
 QUERY = """
@@ -26,10 +33,7 @@ query($login: String!) {
     }
     repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
       totalCount
-      nodes {
-        name
-        stargazerCount
-      }
+      nodes { name stargazerCount }
     }
   }
 }"""
@@ -87,6 +91,51 @@ def stats_card(u):
     return frame(370, 80 + len(items) * 28, "GitHub stats", "\n".join(rows))
 
 
+def rest(url, token):
+    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}", "User-Agent": "profile-stats"})
+    return json.load(urllib.request.urlopen(req, timeout=60))
+
+
+def languages(u):
+    """{language: bytes} over my own repos (private too when STATS_TOKEN allows)."""
+    if STATS_TOKEN:
+        repos = [r["full_name"] for r in rest("https://api.github.com/user/repos?affiliation=owner&per_page=100", STATS_TOKEN)
+                 if not r["fork"] and r["name"] not in SKIP_REPOS]
+        token = STATS_TOKEN
+    else:
+        repos = [f"{USER}/{r['name']}" for r in u["repositories"]["nodes"] if r["name"] not in SKIP_REPOS]
+        token = TOKEN
+    size = {}
+    for full in repos:
+        for lang, n in rest(f"https://api.github.com/repos/{full}/languages", token).items():
+            if lang not in SKIP_LANGS:
+                size[lang] = size.get(lang, 0) + n
+    return size
+
+
+COLORS = {"Python": "#3572A5", "TypeScript": "#3178c6", "CSS": "#663399", "JavaScript": "#f1e05a",
+          "HTML": "#e34c26", "Dockerfile": "#384d54", "Shell": "#89e051"}
+
+
+def langs_card(size):
+    total = sum(size.values()) or 1
+    top = sorted(size.items(), key=lambda kv: -kv[1])[:6]
+    x, bar = 24, []
+    for n, s in top:
+        w = 322 * s / total
+        bar.append(f'<rect x="{x:.1f}" y="66" width="{max(w, 1):.1f}" height="10" fill="{COLORS.get(n, "#8b949e")}" class="grow"/>')
+        x += w
+    rows = []
+    for i, (n, s) in enumerate(top):
+        cx, cy = 24 + (i % 2) * 170, 104 + (i // 2) * 26
+        rows.append(f'<g class="row" style="animation-delay:{0.3 + i * 0.1:.2f}s">'
+                    f'<circle cx="{cx + 5}" cy="{cy - 4}" r="5" fill="{COLORS.get(n, "#8b949e")}"/>'
+                    f'<text x="{cx + 16}" y="{cy}" class="t l">{escape(n)} <tspan class="v" font-size="13">{100 * s / total:.1f}%</tspan></text></g>')
+    clip = '<clipPath id="bar"><rect x="24" y="66" width="322" height="10" rx="5"/></clipPath>'
+    inner = clip + f'<g clip-path="url(#bar)">{"".join(bar)}</g>' + "\n".join(rows)
+    return frame(370, 104 + ((len(top) + 1) // 2) * 26, "Top languages", inner)
+
+
 def activity_card(u, days=30):
     cal = u["contributionsCollection"]["contributionCalendar"]["weeks"]
     pts = [(d["date"], d["contributionCount"]) for w in cal for d in w["contributionDays"]][-days:]
@@ -118,4 +167,5 @@ if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "stats.svg").write_text(stats_card(u), encoding="utf-8")
     (OUT / "activity.svg").write_text(activity_card(u), encoding="utf-8")
-    print("wrote", OUT / "stats.svg", OUT / "activity.svg")
+    (OUT / "langs.svg").write_text(langs_card(languages(u)), encoding="utf-8")
+    print("wrote stats, activity and languages cards", "(private repos included)" if STATS_TOKEN else "(public repos)")
