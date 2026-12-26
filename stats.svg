@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="220" viewBox="0 0 370 220">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#0e1a24"/></linearGradient>
+<linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset=".5" stop-color="#2fbf71"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+<style>
+.t{font-family:Inter,'Segoe UI',Arial,sans-serif}
+.h{font-size:16px;font-weight:700;fill:#e8edf2}
+.l{font-size:13px;fill:#9aa7b4}
+.v{font-size:15px;font-weight:700;fill:#e8edf2}
+.row{animation:in .5s ease-out both}
+@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+.grow{transform-box:fill-box;transform-origin:left;animation:g 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes g{from{transform:scaleX(0)}}
+</style>
+<rect x=".5" y=".5" width="369" height="219" rx="14" fill="url(#bg)" stroke="#ffffff" stroke-opacity=".1"/>
+<text x="24" y="36" class="t h">GitHub stats</text>
+<rect x="24" y="46" width="60" height="3" rx="1.5" fill="url(#acc)"/>
+<g class="row" style="animation-delay:0.00s"><text x="24" y="80" class="t l">🔥  Contributions (last year)</text><text x="346" y="80" text-anchor="end" class="t v">141</text></g>
+<g class="row" style="animation-delay:0.12s"><text x="24" y="108" class="t l">💾  Commits (last year)</text><text x="346" y="108" text-anchor="end" class="t v">129</text></g>
+<g class="row" style="animation-delay:0.24s"><text x="24" y="136" class="t l">📦  Public repositories</text><text x="346" y="136" text-anchor="end" class="t v">15</text></g>
+<g class="row" style="animation-delay:0.36s"><text x="24" y="164" class="t l">⭐  Stars earned</text><text x="346" y="164" text-anchor="end" class="t v">0</text></g>
+<g class="row" style="animation-delay:0.48s"><text x="24" y="192" class="t l">👥  Followers</text><text x="346" y="192" text-anchor="end" class="t v">6</text></g>
+</svg>
